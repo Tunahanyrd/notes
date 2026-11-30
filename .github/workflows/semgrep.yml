@@ -11,11 +11,11 @@
 name: Semgrep
 
 on:
+  # Weekly runs paused while the account billing lock prevents jobs from starting.
+  # Previous cron: 23 4 * * 1 (UTC). Restore after billing is resolved.
   pull_request:
   push:
     branches: [main]
-  schedule:
-    - cron: '23 4 * * 1'
   workflow_dispatch:
 
 permissions:

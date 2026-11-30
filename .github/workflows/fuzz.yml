@@ -1,4 +1,4 @@
-# Scheduled / manual fuzzing of every parser that consumes data a broken
+# Manual fuzzing of every parser that consumes data a broken
 # Samsung Cloud response, a hostile local client or a tampered cache could
 # control (see docs/FUZZING.md). Actions are pinned to the same commit SHAs as
 # ci.yml.
@@ -9,8 +9,8 @@
 name: Fuzz
 
 on:
-  schedule:
-    - cron: '17 3 * * 1'   # weekly, Monday 03:17 UTC
+  # Weekly runs paused while the account billing lock prevents jobs from starting.
+  # Previous cron: 17 3 * * 1 (UTC). Restore after billing is resolved.
   workflow_dispatch:
     inputs:
       seconds:

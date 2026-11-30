@@ -93,7 +93,8 @@ commit a corpus derived from them: every committed input must be synthetic.
 
 ## CI
 
-`.github/workflows/fuzz.yml` runs weekly and on demand (`workflow_dispatch`,
-optional seconds per target): one job per target builds the seeds, replays
+`.github/workflows/fuzz.yml` runs on demand (`workflow_dispatch`,
+optional seconds per target). Weekly runs are paused while the account billing lock
+prevents jobs from starting. Each target job builds the seeds, replays
 `fuzz/regressions/<target>/`, fuzzes the AddressSanitizer build for the given
 time (120 s by default) and uploads `fuzz/artifacts/<target>/` when it finds something.
