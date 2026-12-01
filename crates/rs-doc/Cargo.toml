@@ -12,7 +12,7 @@ crate-type = ["cdylib", "rlib"]
 [dependencies]
 flate2 = { version = "=1.1.11", default-features = false, features = ["zlib"] }
 pyo3 = { workspace = true, optional = true }
-regex = { version = "=1.13.1", default-features = false, features = ["std", "perf", "unicode"] }
+regex = { version = "=1.13.2", default-features = false, features = ["std", "perf", "unicode"] }
 rs-common = { path = "../rs-common", optional = true }
 roxmltree = { workspace = true }
 sha2 = { workspace = true }
