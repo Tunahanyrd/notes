@@ -23,7 +23,7 @@ rs_editor = { path = "../rs-editor", package = "rs-editor" }
 rs_ink = { path = "../rs-ink", package = "rs-ink" }
 rs_ops = { path = "../rs-ops", package = "rs-ops" }
 rs_store = { path = "../rs-store", package = "rs-store" }
-resvg = { version = "=0.49.0", default-features = false, features = ["raster-images"] }
+resvg = { version = "=0.50.0", default-features = false, features = ["raster-images"] }
 imagesize = "=0.15.0"
 
 [features]
