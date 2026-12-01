@@ -71,22 +71,22 @@ jobs:
       - name: Third-party license list is up to date
         run: python3 tools/third_party_licenses.py --check
       - name: cargo-deny licenses (engine workspace)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check licenses
           manifest-path: ./Cargo.toml
       - name: cargo-deny licenses (desktop shell)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check licenses
           manifest-path: ./desktop/src-tauri/Cargo.toml
       - name: cargo-deny licenses (ink renderer)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check licenses
           manifest-path: ./tools/ink-renderer/Cargo.toml
       - name: cargo-deny licenses (live pen preview, WebAssembly)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check licenses
           manifest-path: ./crates/notes-ink-live/Cargo.toml
@@ -122,22 +122,22 @@ jobs:
       # RustSec advisories, banned crates and sources for every lock file.
       # Accepted advisories are listed with their reason in deny.toml.
       - name: cargo-deny advisories (engine workspace)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check advisories bans sources
           manifest-path: ./Cargo.toml
       - name: cargo-deny advisories (desktop shell)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check advisories bans sources
           manifest-path: ./desktop/src-tauri/Cargo.toml
       - name: cargo-deny advisories (ink renderer)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check advisories bans sources
           manifest-path: ./tools/ink-renderer/Cargo.toml
       - name: cargo-deny advisories (live pen preview, WebAssembly)
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check advisories bans sources
           manifest-path: ./crates/notes-ink-live/Cargo.toml
