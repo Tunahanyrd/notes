@@ -11,22 +11,22 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 base64.workspace = true
-libc = "=0.2.191"
+libc = "=0.2.192"
 parking_lot = "=0.13.0"
 pyo3 = { workspace = true, optional = true }
-roxmltree = "=0.21.2"
+roxmltree = "=0.21.3"
 rs-common = { path = "../rs-common", optional = true }
 rs-editor = { path = "../rs-editor" }
 rs-ops = { path = "../rs-ops" }
 rs_ink = { path = "../rs-ink", package = "rs-ink" }
 rs_doc = { path = "../rs-doc", package = "rs-doc" }
-rusqlite = "=0.41.1"
+rusqlite = "=0.44.0"
 sha2 = { workspace = true }
 serde.workspace = true
 serde_json.workspace = true
-zip = { version = "=9.5.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
-zstd = { version = "=0.14.3", default-features = false }
-uuid = { version = "=1.29.0", features = ["v4"] }
+zip = { version = "=9.10.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+zstd = { version = "=0.14.6", default-features = false }
+uuid = { version = "=1.30.0", features = ["v4"] }
 
 [dev-dependencies]
 notes-host = { path = "../notes-host" }

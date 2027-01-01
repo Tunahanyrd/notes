@@ -15,4 +15,4 @@ publish = false
 name = "notes_platform"
 
 [dependencies]
-libc = "=0.2.191"
+libc = "=0.2.192"

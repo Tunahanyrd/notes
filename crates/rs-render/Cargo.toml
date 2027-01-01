@@ -10,8 +10,8 @@ name = "_render"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-flate2 = { version = "=1.1.11", default-features = false, features = ["zlib"] }
-libc = "=0.2.191"
+flate2 = { version = "=1.2.0", default-features = false, features = ["zlib"] }
+libc = "=0.2.192"
 sha2 = { workspace = true }
 serde_json = { workspace = true }
 roxmltree = { workspace = true }
@@ -23,7 +23,7 @@ rs_editor = { path = "../rs-editor", package = "rs-editor" }
 rs_ink = { path = "../rs-ink", package = "rs-ink" }
 rs_ops = { path = "../rs-ops", package = "rs-ops" }
 rs_store = { path = "../rs-store", package = "rs-store" }
-resvg = { version = "=0.49.0", default-features = false, features = ["raster-images"] }
+resvg = { version = "=0.51.0", default-features = false, features = ["raster-images"] }
 imagesize = "=0.15.0"
 
 [features]
