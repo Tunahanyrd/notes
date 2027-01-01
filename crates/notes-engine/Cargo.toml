@@ -27,7 +27,7 @@ rs_store = { path = "../rs-store", package = "rs-store" }
 rs_doc = { path = "../rs-doc", package = "rs-doc" }
 rs_ops = { path = "../rs-ops", package = "rs-ops" }
 notes_platform = { path = "../notes-platform", package = "notes-platform" }
-libc = "=0.2.191"
+libc = "=0.2.192"
 
 [features]
 # Statically link SQLite (packaged builds without a system libsqlite3).

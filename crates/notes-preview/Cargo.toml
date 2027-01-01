@@ -22,7 +22,7 @@ rs_editor = { path = "../rs-editor", package = "rs-editor" }
 rs_render = { path = "../rs-render", package = "rs-render" }
 sha2 = { workspace = true }
 getrandom = { workspace = true }
-libc = "=0.2.191"
+libc = "=0.2.192"
 
 [dev-dependencies]
 rs_store = { path = "../rs-store", package = "rs-store", features = ["read-tracing"] }
